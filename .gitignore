@@ -1,0 +1,1 @@
+Nothing should be ignored based on the provided file changes. The only added file is ARCHITECTURE.md, which is a documentation file that should be tracked in version control. There are no build artifacts, dependencies, temporary files, or other items that need to be ignored.
